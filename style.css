@@ -299,7 +299,7 @@ body.locked{padding:0!important;background:var(--dark)}
 #logoutBtn svg{width:20px;height:20px}
 #gate[data-screen=landing] .login,#gate[data-screen=login] .landing{display:none}
 
-.landing{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;color:#fff;background:linear-gradient(90deg,rgba(25,4,30,.96) 0%,rgba(25,4,30,.82) 45%,rgba(25,4,30,.25) 100%),url(landing-gym.jpg) center/cover var(--dark);padding:22px clamp(18px,6vw,90px) calc(36px + env(safe-area-inset-bottom))}
+.landing{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;color:#fff;background:linear-gradient(90deg,rgba(25,4,30,.96) 0%,rgba(25,4,30,.82) 45%,rgba(25,4,30,.25) 100%),url(images/landing-gym.jpg) center/cover var(--dark);padding:22px clamp(18px,6vw,90px) calc(36px + env(safe-area-inset-bottom))}
 .g-top{display:flex;align-items:center;gap:12px;padding-top:env(safe-area-inset-top)}
 .g-top img{height:42px;padding:3px 6px;border-radius:12px;background:#fff}
 .g-top b{display:block;font-size:19px}
@@ -315,7 +315,7 @@ body.locked{padding:0!important;background:var(--dark)}
 .g-points b{display:block;font-size:26px;color:#fff}
 
 .login{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1.1fr 1fr;background:#fff}
-.l-photo{display:flex;align-items:flex-end;padding:44px;color:#fff;background:linear-gradient(180deg,rgba(25,4,30,.1) 40%,rgba(25,4,30,.92)),url(login-gym.jpg) center/cover var(--dark)}
+.l-photo{display:flex;align-items:flex-end;padding:44px;color:#fff;background:linear-gradient(180deg,rgba(25,4,30,.1) 40%,rgba(25,4,30,.92)),url(images/login-gym.jpg) center/cover var(--dark)}
 .l-photo h2{margin:0;font-size:clamp(26px,3vw,42px);line-height:1.1}
 .l-side{display:grid;place-items:center;padding:32px 20px}
 #loginForm{width:100%;max-width:360px;display:grid;gap:14px;animation:fadeUp .6s both}
@@ -330,7 +330,7 @@ body.locked{padding:0!important;background:var(--dark)}
 .g-back{justify-self:start;padding:0}
 #loginError{min-height:18px;font-size:13px;font-weight:600;color:#c62828}
 @media(max-width:720px){
-  .landing{background:linear-gradient(180deg,rgba(25,4,30,.75),rgba(25,4,30,.93)),url(landing-gym.jpg) 65% center/cover var(--dark)}
+  .landing{background:linear-gradient(180deg,rgba(25,4,30,.75),rgba(25,4,30,.93)),url(images/landing-gym.jpg) 65% center/cover var(--dark)}
   .g-points{gap:24px}
   .login{grid-template-columns:1fr;grid-template-rows:200px 1fr}
   .l-photo{padding:20px}

@@ -233,10 +233,10 @@ function render(app, ctx){
         <td class="r amt">${r ? money(r*l.qty) : "-"}</td></tr>`;
     });
     const bank = lines(company.bank).length ? `<b>Bank Details :</b><br>${multi(company.bank)}` : "";
-    const header = `<div class="qhead"><img src="${window.QLOGO || "logo-full.png"}" alt="Fitwave"/><div class="who"><h1>${esc(company.name)}</h1>
+    const header = `<div class="qhead"><img src="${window.QLOGO || "images/logo-full.png"}" alt="Fitwave"/><div class="who"><h1>${esc(company.name)}</h1>
         ${company.address ? `<div><b>${multi(company.address)}</b></div>` : ""}
         <div>${[company.phone && "☎ " + esc(company.phone), company.email && "✉ " + esc(company.email)].filter(Boolean).join("&emsp;")}</div></div>
-        <img src="${window.PLOGO || "partner-logo.png"}" alt="Rai Fitness"/></div>`;
+        <img src="${window.PLOGO || "images/partner-logo.png"}" alt="Rai Fitness"/></div>`;
     const intro = `<div class="intro"><h2>QUOTATION</h2>
         <div class="qmeta"><div>${company.gstin ? "<b>GSTIN :</b> " + esc(company.gstin) : ""}</div>
           <div class="r"><div><b>Quotation No. :</b> <b class="big">${esc(q.no)}</b></div><div><b>Date :</b> ${niceDate(q.date)}</div><div><b>Valid till :</b> ${niceDate(q.valid)}</div></div></div>
@@ -332,7 +332,7 @@ function render(app, ctx){
     if (part.length) placeTerms(); else partHigh = 0;
     if (partHigh + signHigh > space) pages.push({ head: false, body: sign }); else pages[pages.length-1].body += sign;
 
-    sheet.innerHTML = pages.map(p => `<div class="pg">${p.head ? header : ""}${p.body}<img class="wm" src="${window.QLOGO || "logo-full.png"}" alt=""/></div>`).join("");
+    sheet.innerHTML = pages.map(p => `<div class="pg">${p.head ? header : ""}${p.body}<img class="wm" src="${window.QLOGO || "images/logo-full.png"}" alt=""/></div>`).join("");
     sheet.querySelectorAll(".terms").forEach(e => { e.style.fontSize = fontStyle; });
     sheet.querySelectorAll(".items .im img").forEach(i => { i.style.height = photo; });
     totals();

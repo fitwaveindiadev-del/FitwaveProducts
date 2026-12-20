@@ -3,7 +3,7 @@ const P = window.PRODUCTS, CUR = window.CURRENCY || "";
 const $ = s => document.querySelector(s);
 const app = $("#app"), q = $("#q");
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const img = p => encodeURI(p.image);
+const img = p => encodeURI("images/" + p.image);
 
 // ---------- prices (file defaults + local admin overrides) ----------
 let local = JSON.parse(localStorage.getItem("gym_prices") || "{}");
